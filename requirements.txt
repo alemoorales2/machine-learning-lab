@@ -1,0 +1,10 @@
+jupyterlab
+numpy
+pandas
+matplotlib
+seaborn
+plotly
+scikit-learn
+kmodes==0.12.2
+joblib
+tensorflow
