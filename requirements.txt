@@ -5,6 +5,7 @@ matplotlib
 seaborn
 plotly
 scikit-learn
+imbalanced-learn
 kmodes==0.12.2
 joblib
 tensorflow
